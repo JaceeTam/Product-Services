@@ -1,0 +1,6 @@
+.venv
+.env
+.dockerignore
+supervisord.conf
+firebase_credentials.json
+Dockerfile
